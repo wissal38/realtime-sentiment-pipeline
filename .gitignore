@@ -1,0 +1,14 @@
+# Dataset files are downloaded separately; do not commit large tweet corpora.
+data/*.csv
+spark/*.csv
+
+# Local processing outputs and dependency caches.
+data/clean_local/
+pig/pig-0.17.0/
+spark/export/
+spark/ivy/
+
+# Python-generated files.
+__pycache__/
+*.py[cod]
+.venv/
