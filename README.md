@@ -109,7 +109,3 @@ dashboard/  app.py (Streamlit)
 - Il a appris sur des tweets de 2009. Sur des messages récents, il sera moins fiable.
 - Les étiquettes viennent des émoticônes, elles contiennent donc du bruit.
 - Un seul datanode et Spark en mode local : le passage à l'échelle n'est pas mesuré.
-
-## Auteure
-
-Wissal Ait Brahim, ingénieure Big Data & Business Intelligence (Polytech Internationale).
